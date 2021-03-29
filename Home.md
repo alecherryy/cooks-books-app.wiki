@@ -11,6 +11,5 @@ On the whole, CooksBooks seeks to create a more dynamic environment in which rec
 
 ## Technologies and Tools
 Our application is built using a combination of modern technologies, development tools and languages. Our stack is "divided" between the back-end and front-end. The application is hosted on Heroku and relies on a private API design and implemented by the team, the [Spoonacular](https://spoonacular.com/food-api) public API and a NoSQL database; to honor the limited budget and timeline, we opted to use [MondoDB](https://www.mongodb.com/).
-### Front-end Stack
-Our front-end is built following a mobile-first approach. 
-### Back-end Stack
+
+Our front-end is built following a mobile-first approach. Our stack includes the following technologies: React, Sass and Storybook; our back-end is implemented using Node.JS.
