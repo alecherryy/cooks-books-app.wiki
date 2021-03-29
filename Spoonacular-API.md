@@ -11,7 +11,7 @@ GET /recipes/{id}/information
 ```
 
 | Attribute      | Type        | Required    | Description                   |
-| -------------- | ----------- | ----------- | ----------------------------- |
+| :------------- | :---------- | :---------- | :---------------------------- |
 | id             | string      | yes         | The id of the recipe          |
 
 To retrieve detailed information about the specified recipe.
