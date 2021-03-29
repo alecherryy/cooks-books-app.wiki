@@ -5,7 +5,7 @@ To populate our website, we decided to use the popular food API, [Spoonacular](h
 In this section, we explore the API functions we have integrated into our application, their functionality, sample response and expected output.
 
 ### Recipe Information
-When browsing to an individual recipe page, two separate calls are made to the API:
+When browsing to an individual recipe page, two separate calls are made to the API to retrieve detailed information about the specified recipe.
 ```
 GET /recipes/{id}/information
 ```
@@ -14,7 +14,8 @@ GET /recipes/{id}/information
 | :------------- | :---------- | :---------- | :---------------------------- |
 | id             | string      | yes         | The id of the recipe          |
 
-To retrieve detailed information about the specified recipe.
+
+Example response:
 ```
 {
   "id": 716429,
@@ -53,11 +54,15 @@ To retrieve detailed information about the specified recipe.
   },
 }
 ```
-We simultaneously make an additional call to receive a preformatted list of instructions for the given recipe, by running the following query
+We simultaneously make an additional call to receive a preformatted list of instructions for the given recipe, by running the following query:
 ```
 GET /recipes/{id}/analyzeInstructions
 ```
-which returns the following response
+| Attribute      | Type        | Required    | Description                   |
+| :------------- | :---------- | :---------- | :---------------------------- |
+| id             | string      | yes         | The id of the recipe          |
+
+Example response:
 ```
 {
   "parsedInstructions": [
@@ -120,9 +125,13 @@ which returns the following response
 ### Search Recipe
 Complex search incorporating search by query, by ingredients, and by nutrients into one endpoint; the number of expected results (1 through 100) is appended to the URL to customize the number of returned items.
 ```
-GET /recipes/complexSearch?query={keyword}&number={numOfResults}
+GET /recipes/complexSearch?query={keyword}&number={number}
 ```
-Running the query will return the following response.
+
+| Attribute      | Type        | Required    | Description                   |
+| :------------- | :---------- | :---------- | :---------------------------- |
+| id             | string      | yes         | The id of the recipe          |
+Example response:
 ```
 {
   "offset": 0,
@@ -159,11 +168,15 @@ GET /recipes/{id}/information
 to retrieve additional informatin about each recipe; we specifically want to collect the following data: summary, score, time of preparation and servings. The information is then plugged into our `<Teaser />` component along side the recipe title and image.
 
 ### Random Recipes
-Return a specified number of random recipes.
+Return a specified number of random recipes:
 ```
-GET /recipes/random?number={numOfResults}
+GET /recipes/random?number={number}
 ```
-Running the query will return the following response. In this example, we assume a total number of 2 results.
+| Attribute      | Type        | Required    | Description                   |
+| :------------- | :---------- | :---------- | :---------------------------- |
+| number         | integer      | no         | The `num` of desired results  |
+
+Example response:
 ```
 {
   recipes: [
