@@ -10,6 +10,8 @@ Two anticipated users of the platform are:
 On the whole, CooksBooks seeks to create a more dynamic environment in which recipes can be shared and celebrated. By providing search functionality, and highlighting random recipes, it helps to expand users views of recipes. The reviewing and favoriting features allow users to tailor their own experience towards what they like, while also creating a space for, and actively encouraging, discussion amongst individuals, in ways that existing mediums currently do not.
 
 ## Technologies and Tools
-Our application is built using a combination of modern technologies, development tools and languages. Our stack is "divided" between the back-end and front-end. The application is hosted on Heroku and relies on a private API design and implemented by the team, the [Spoonacular](https://spoonacular.com/food-api) public API and a NoSQL database; to honor the limited budget and timeline, we opted to use [MondoDB](https://www.mongodb.com/).
+Our application is built using a combination of modern technologies, development tools and languages. Our stack is "divided" between the back-end and front-end. The application is hosted on Heroku and relies on a private API design and implemented by the team, the [Spoonacular](https://spoonacular.com/food-api) public API and a NoSQL database; to honor the limited budget and timeline, we opted to use [MondoDB](https://www.mongodb.com/). Our front-end is built following a mobile-first approach. Our stack includes the following technologies: React, Sass and Storybook; our back-end is implemented using Node.JS.
 
-Our front-end is built following a mobile-first approach. Our stack includes the following technologies: React, Sass and Storybook; our back-end is implemented using Node.JS.
+## Environments
+Development: [https://dev-cooks-books-app.herokuapp.com/](https://dev-cooks-books-app.herokuapp.com/)
+Production: [https://cooks-books-app.herokuapp.com/](https://cooks-books-app.herokuapp.com/)
