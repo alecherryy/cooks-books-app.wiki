@@ -1,3 +1,6 @@
+1. __Owner__: [@alecherryy](https://github.com/alecherryy)
+2. __Contributors__: [@looper-m](https://github.com/looper-m), [@rileyhgrant](https://github.com/rileyhgrant)
+
 ## Overview
 CooksBooks is a web application that aims to bring both culinary creators and food enthusiasts together in a more level playing field than currently exists. By giving users the freedom of registering as either a chef or a foodie, it allows everyone to enjoy good recipes and food, while providing confidence in the robustness of recipes and reviews on the platform. Overall, CooksBooks provides a space for everyday individuals to browse recipes and be a part of an ongoing discussion, in contrast to the existing spaces of food critic reviews and recipe blogs.
 
